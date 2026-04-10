@@ -1,0 +1,816 @@
+{
+  "views": {
+    "flow|symbol:calculator:SessionSnapshot": {
+      "nodes": {
+        "flow:symbol:calculator:SessionSnapshot:entry": {
+          "x": 0.0,
+          "y": -47.0
+        },
+        "symbol:calculator:SessionSnapshot.history_count": {
+          "x": 1290.0,
+          "y": -56.0
+        },
+        "symbol:calculator:SessionSnapshot.last_expression": {
+          "x": 1750.0,
+          "y": -56.0
+        },
+        "symbol:calculator:SessionSnapshot.last_result": {
+          "x": 830.0,
+          "y": -56.0
+        },
+        "symbol:calculator:SessionSnapshot.memory": {
+          "x": 370.0,
+          "y": -56.0
+        },
+        "symbol:calculator:SessionSnapshot.variables": {
+          "x": 2210.0,
+          "y": -56.0
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "flow|symbol:calculator:add": {
+      "nodes": {
+        "flow:symbol:calculator:add:entry": {
+          "x": -195.2451524230007,
+          "y": -45.71849691860131
+        },
+        "flow:symbol:calculator:add:param:a": {
+          "x": -120.28750332070724,
+          "y": 59.424739275581416
+        },
+        "flow:symbol:calculator:add:param:b": {
+          "x": -89.6113915270094,
+          "y": 171.79983758063608
+        },
+        "flow:symbol:calculator:add:statement:0": {
+          "x": 280.4201864921893,
+          "y": -13.458657553713511
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "flow|symbol:calculator:calculate": {
+      "nodes": {
+        "flow:symbol:calculator:calculate:entry": {
+          "x": -737.2190132367368,
+          "y": -373.1696902587675
+        },
+        "flow:symbol:calculator:calculate:param:a": {
+          "x": -474.7082638108142,
+          "y": 72.54482045531194
+        },
+        "flow:symbol:calculator:calculate:param:b": {
+          "x": -405.249830617949,
+          "y": 164.70632476810562
+        },
+        "flow:symbol:calculator:calculate:param:operation": {
+          "x": -337.6601897073251,
+          "y": 255.2567803294677
+        },
+        "flow:symbol:calculator:calculate:statement:0": {
+          "x": -362.5803223812571,
+          "y": -301.94575736425855
+        },
+        "flow:symbol:calculator:calculate:statement:1": {
+          "x": 1058.0183235746813,
+          "y": 415.6175560477857
+        },
+        "flow:symbol:calculator:calculate:statement:2": {
+          "x": 534.4821314805076,
+          "y": -408.9160068354509
+        },
+        "flow:symbol:calculator:calculate:statement:3": {
+          "x": 1055.294117647059,
+          "y": 312.4117647058824
+        },
+        "flow:symbol:calculator:calculate:statement:4": {
+          "x": 1025.6470588235295,
+          "y": -518.6764705882352
+        },
+        "flow:symbol:calculator:calculate:statement:5": {
+          "x": 1536.2941176470586,
+          "y": 106.05882352941175
+        },
+        "flow:symbol:calculator:calculate:statement:6": {
+          "x": 840.9411764705881,
+          "y": -113.88235294117646
+        },
+        "flow:symbol:calculator:calculate:statement:7": {
+          "x": 1536.7290345743563,
+          "y": 10.19320652433464
+        },
+        "flow:symbol:calculator:calculate:statement:8": {
+          "x": 1533.8235294117649,
+          "y": -157.17647058823525
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "flow|symbol:expression_parser:_validate_number": {
+      "nodes": {
+        "flow:symbol:expression_parser:_validate_number:entry": {
+          "x": -18.782600280661953,
+          "y": -164.2451182113387
+        },
+        "flow:symbol:expression_parser:_validate_number:param:number_text": {
+          "x": -74.81796539446007,
+          "y": 126.5782512597316
+        },
+        "flow:symbol:expression_parser:_validate_number:statement:0": {
+          "x": 325.56214352428924,
+          "y": -44.676088045903306
+        },
+        "flow:symbol:expression_parser:_validate_number:statement:1": {
+          "x": 894.6782498041549,
+          "y": -32.93210329392059
+        }
+      },
+      "reroutes": [
+        {
+          "id": "data-flow-symbol-expression_parser-_validate_number-param-number_text--flow-symbol-expression_parser-_validate_number-statement-1-number_text-2-e11bddc0-2c92-49e9-93e2-caa437af54b3",
+          "edgeId": "data:flow:symbol:expression_parser:_validate_number:param:number_text->flow:symbol:expression_parser:_validate_number:statement:1:number_text:2",
+          "order": 0,
+          "x": 730.8781711801352,
+          "y": 106.74729753610671
+        }
+      ],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "flow|symbol:expression_parser:to_rpn": {
+      "nodes": {
+        "flow:symbol:expression_parser:to_rpn:entry": {
+          "x": 0.0,
+          "y": -48.0
+        },
+        "flow:symbol:expression_parser:to_rpn:param:tokens": {
+          "x": 3272.0,
+          "y": -666.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:0": {
+          "x": 521.0,
+          "y": -48.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:1": {
+          "x": 1039.5,
+          "y": -203.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:10": {
+          "x": 6276.0,
+          "y": -280.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:11": {
+          "x": 6864.0,
+          "y": -259.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:12": {
+          "x": 5688.0,
+          "y": -136.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:13": {
+          "x": 7452.0,
+          "y": -222.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:14": {
+          "x": 7948.0,
+          "y": -158.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:15": {
+          "x": 8536.0,
+          "y": -222.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:16": {
+          "x": 9124.0,
+          "y": -308.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:17": {
+          "x": 9712.0,
+          "y": -308.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:18": {
+          "x": 10300.0,
+          "y": -294.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:19": {
+          "x": 10888.0,
+          "y": -326.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:2": {
+          "x": 1589.5,
+          "y": 402.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:20": {
+          "x": 11476.0,
+          "y": -342.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:21": {
+          "x": 12092.0,
+          "y": -294.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:22": {
+          "x": 12711.0,
+          "y": -337.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:23": {
+          "x": 13240.0,
+          "y": -406.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:24": {
+          "x": 9130.0,
+          "y": -136.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:25": {
+          "x": 9771.0,
+          "y": -136.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:26": {
+          "x": 10300.0,
+          "y": -122.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:27": {
+          "x": 10894.0,
+          "y": -154.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:28": {
+          "x": 11535.0,
+          "y": -149.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:29": {
+          "x": 12064.0,
+          "y": -122.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:3": {
+          "x": 2160.0,
+          "y": -158.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:30": {
+          "x": 12652.0,
+          "y": -165.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:31": {
+          "x": 13240.0,
+          "y": -234.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:32": {
+          "x": 13240.0,
+          "y": -62.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:33": {
+          "x": 13828.0,
+          "y": -206.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:34": {
+          "x": 14416.0,
+          "y": -185.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:35": {
+          "x": 14912.0,
+          "y": -158.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:36": {
+          "x": 15500.0,
+          "y": -158.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:37": {
+          "x": 16088.0,
+          "y": -244.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:38": {
+          "x": 16088.0,
+          "y": -72.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:39": {
+          "x": 16676.0,
+          "y": -131.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:4": {
+          "x": 2797.0,
+          "y": -237.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:40": {
+          "x": 17264.0,
+          "y": -94.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:41": {
+          "x": 17778.0,
+          "y": -94.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:42": {
+          "x": 18366.0,
+          "y": -131.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:43": {
+          "x": 18954.0,
+          "y": -94.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:44": {
+          "x": 2160.0,
+          "y": 62.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:45": {
+          "x": 2748.0,
+          "y": -17.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:46": {
+          "x": 3336.0,
+          "y": -2.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:47": {
+          "x": 3924.0,
+          "y": -7.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:48": {
+          "x": 4558.0,
+          "y": -2.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:49": {
+          "x": 2813.0,
+          "y": 155.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:5": {
+          "x": 3395.0,
+          "y": -222.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:6": {
+          "x": 3971.899148184757,
+          "y": -402.2408478911968
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:7": {
+          "x": 4512.0,
+          "y": -222.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:8": {
+          "x": 5100.0,
+          "y": -232.0
+        },
+        "flow:symbol:expression_parser:to_rpn:statement:9": {
+          "x": 5688.0,
+          "y": -308.0
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "flow|symbol:operations:CalculatorError": {
+      "nodes": {
+        "flow:symbol:operations:CalculatorError:entry": {
+          "x": 0.0,
+          "y": 0.0
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "module|module:app": {
+      "nodes": {
+        "module:app": {
+          "x": -139.90796513186035,
+          "y": -49.30294410856324
+        },
+        "module:calculator": {
+          "x": 425.1485435098989,
+          "y": -294.5340792692322
+        },
+        "symbol:app:current_operation": {
+          "x": 552.2264596421766,
+          "y": -128.19879861037143
+        },
+        "symbol:app:first_number": {
+          "x": 544.8040407922472,
+          "y": -14.065424012567004
+        },
+        "symbol:app:result": {
+          "x": 546.3647304985798,
+          "y": 73.50329056052365
+        },
+        "symbol:app:result2": {
+          "x": 508.1866813260324,
+          "y": 300.84550291724076
+        },
+        "symbol:app:second_number": {
+          "x": 548.4425473032755,
+          "y": 159.7541818673822
+        },
+        "symbol:app:third_number": {
+          "x": 335.71042838085214,
+          "y": 422.0921990318126
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "module|module:calculator": {
+      "nodes": {
+        "module:app": {
+          "x": -314.3699491972045,
+          "y": 3.449124493655436
+        },
+        "module:calculator": {
+          "x": 171.32880254428937,
+          "y": 1.222750643997209
+        },
+        "module:expression_parser": {
+          "x": 863.718754406197,
+          "y": 22.707955861484734
+        },
+        "module:operations": {
+          "x": 862.4624997550573,
+          "y": 333.6024403390713
+        },
+        "symbol:calculator:CalculationRecord": {
+          "x": 835.9716908167105,
+          "y": -396.1094174112566
+        },
+        "symbol:calculator:CalculatorEngine": {
+          "x": 836.9097273702448,
+          "y": -298.97555883942954
+        },
+        "symbol:calculator:CalculatorSettings": {
+          "x": 837.4745074849329,
+          "y": -202.28119623469505
+        },
+        "symbol:calculator:SessionSnapshot": {
+          "x": 837.5048076817268,
+          "y": -108.06647924410804
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "module|module:expression_parser": {
+      "nodes": {
+        "module:calculator": {
+          "x": -308.66938802372545,
+          "y": 58.72628733790546
+        },
+        "module:expression_parser": {
+          "x": 192.33061197627455,
+          "y": 64.72628733790546
+        },
+        "module:operations": {
+          "x": 203.0315571426886,
+          "y": 367.46404963402904
+        },
+        "symbol:expression_parser:Token": {
+          "x": 744.5953842197599,
+          "y": -338.8112517525394
+        },
+        "symbol:expression_parser:_can_start_negative_number": {
+          "x": 750.1285257543861,
+          "y": -218.46887865743312
+        },
+        "symbol:expression_parser:_validate_number": {
+          "x": 749.0,
+          "y": -119.0
+        },
+        "symbol:expression_parser:evaluate_expression": {
+          "x": 748.1666794422902,
+          "y": -23.923692624192014
+        },
+        "symbol:expression_parser:to_rpn": {
+          "x": 748.0401738799633,
+          "y": 69.92470272022167
+        },
+        "symbol:expression_parser:tokenize": {
+          "x": 745.2911648125577,
+          "y": 167.29217490858738
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "module|module:operations": {
+      "nodes": {
+        "module:calculator": {
+          "x": 2.8444478280912895,
+          "y": -114.28276435783695
+        },
+        "module:expression_parser": {
+          "x": 3.7244708139718994,
+          "y": 132.4220213650212
+        },
+        "module:operations": {
+          "x": 559.8829078219078,
+          "y": 3.7158243402264337
+        },
+        "symbol:operations:CalculatorError": {
+          "x": 592.6156114520974,
+          "y": -650.6953080534431
+        },
+        "symbol:operations:FUNCTIONS": {
+          "x": 306.94652449623646,
+          "y": 762.6118377515048
+        },
+        "symbol:operations:OPERATORS": {
+          "x": 310.55602145604973,
+          "y": 861.7765794530937
+        },
+        "symbol:operations:absolute": {
+          "x": 2605.790198116685,
+          "y": 488.68189560071767
+        },
+        "symbol:operations:add": {
+          "x": 1085.22301913401,
+          "y": -584.4063943733215
+        },
+        "symbol:operations:average": {
+          "x": 1085.9487171300025,
+          "y": -377.5373103150887
+        },
+        "symbol:operations:divide": {
+          "x": 1417.1427814068672,
+          "y": -476.9697448163673
+        },
+        "symbol:operations:execute_function": {
+          "x": 1417.8471601080191,
+          "y": -376.7103670212248
+        },
+        "symbol:operations:execute_operator": {
+          "x": 2013.963834635059,
+          "y": 8.006158841357816
+        },
+        "symbol:operations:get_function_arity": {
+          "x": 1807.2134163953515,
+          "y": 56.794107412452874
+        },
+        "symbol:operations:get_operator_associativity": {
+          "x": 2155.5440782760516,
+          "y": 148.44714916931883
+        },
+        "symbol:operations:get_operator_precedence": {
+          "x": 1667.195514610414,
+          "y": 199.99737165898048
+        },
+        "symbol:operations:is_function": {
+          "x": 1921.7194929840184,
+          "y": 225.3250799556544
+        },
+        "symbol:operations:is_operator": {
+          "x": 2213.185718975816,
+          "y": 356.0689784158418
+        },
+        "symbol:operations:maximum": {
+          "x": 1768.029120534461,
+          "y": 413.5133720909706
+        },
+        "symbol:operations:minimum": {
+          "x": 1983.0112506931764,
+          "y": 396.7830980909118
+        },
+        "symbol:operations:modulus": {
+          "x": 2056.367374801838,
+          "y": 558.7543659278454
+        },
+        "symbol:operations:multiply": {
+          "x": 1416.984148195818,
+          "y": -583.0378222453022
+        },
+        "symbol:operations:negate": {
+          "x": 2202.017605850645,
+          "y": 674.4721527347864
+        },
+        "symbol:operations:percentage": {
+          "x": 1624.737587092245,
+          "y": 705.7911750916793
+        },
+        "symbol:operations:power": {
+          "x": 1903.7307033084471,
+          "y": 769.9996798890935
+        },
+        "symbol:operations:square": {
+          "x": 2101.345149382053,
+          "y": 852.5200077342727
+        },
+        "symbol:operations:square_root": {
+          "x": 1732.283921955449,
+          "y": 902.0568579789998
+        },
+        "symbol:operations:subtract": {
+          "x": 1084.927574477798,
+          "y": -479.12861334722544
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "module|repo:/Users/noahphillips/Documents/git-repos/Calculator": {
+      "nodes": {
+        "module:app": {
+          "x": 122.31000729219728,
+          "y": 0.12922141788198616
+        },
+        "module:calculator": {
+          "x": 600.1560106830018,
+          "y": -2.057262569018675
+        },
+        "module:expression_parser": {
+          "x": 1088.4136616111086,
+          "y": -4.156010590907783
+        },
+        "module:operations": {
+          "x": 1533.6039249528526,
+          "y": -8.070975070425533
+        },
+        "repo-root": {
+          "x": -482.99999999999994,
+          "y": 0.0
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "repo|repo-root": {
+      "nodes": {
+        "module:app": {
+          "x": 270.44880415858404,
+          "y": 13.083686608941136
+        },
+        "module:calculator": {
+          "x": 770.4047146673084,
+          "y": 5.349288938040203
+        },
+        "module:expression_parser": {
+          "x": 1255.7919104424582,
+          "y": 13.56639222652922
+        },
+        "module:operations": {
+          "x": 1709.7983595944077,
+          "y": 9.040609452675412
+        },
+        "repo-root": {
+          "x": 344.7000992812035,
+          "y": -246.6908825738768
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "symbol|symbol:calculator:add": {
+      "nodes": {
+        "module:calculator": {
+          "x": 88.3562212911961,
+          "y": -114.09072422065
+        },
+        "symbol:calculator:add": {
+          "x": 721.7884555287596,
+          "y": -13.254889057519044
+        },
+        "symbol:calculator:calculate": {
+          "x": 84.98103760355633,
+          "y": 9.916468700588672
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "symbol|symbol:calculator:calculate": {
+      "nodes": {
+        "module:app": {
+          "x": -311.5120585123817,
+          "y": 62.20783580300799
+        },
+        "module:calculator": {
+          "x": -313.75342881490315,
+          "y": -125.92160093571252
+        },
+        "symbol:calculator:add": {
+          "x": 708.1318462426678,
+          "y": -162.8946008625523
+        },
+        "symbol:calculator:calculate": {
+          "x": 181.74691742999363,
+          "y": -20.052265135468183
+        },
+        "symbol:calculator:divide": {
+          "x": 708.8816656917495,
+          "y": -64.5562303734046
+        },
+        "symbol:calculator:multiply": {
+          "x": 710.9275303060272,
+          "y": 32.9677499758251
+        },
+        "symbol:calculator:subtract": {
+          "x": 712.7173825480031,
+          "y": 131.83996329643782
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "symbol|symbol:expression_parser:Token": {
+      "nodes": {
+        "module:expression_parser": {
+          "x": -36.81260920826483,
+          "y": -323.15074335168396
+        },
+        "module:operations": {
+          "x": 124.88280657819288,
+          "y": -128.53412393456065
+        },
+        "symbol:expression_parser:Token": {
+          "x": 769.664168754283,
+          "y": -69.28271225165452
+        },
+        "symbol:expression_parser:to_rpn": {
+          "x": 131.20842603452616,
+          "y": 7.710157629783524
+        },
+        "symbol:expression_parser:tokenize": {
+          "x": 130.6787748079335,
+          "y": 102.9416099645407
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    },
+    "symbol|symbol:operations:CalculatorError": {
+      "nodes": {
+        "module:operations": {
+          "x": 453.1162922507158,
+          "y": -961.4388654228292
+        },
+        "symbol:calculator:CalculatorEngine.resolve_symbol": {
+          "x": 154.81596506649572,
+          "y": 388.3546346866053
+        },
+        "symbol:calculator:CalculatorEngine.set_variable": {
+          "x": 149.9610469895038,
+          "y": 489.2907306267889
+        },
+        "symbol:expression_parser:_validate_number": {
+          "x": 119.0034025722465,
+          "y": -689.6255778582431
+        },
+        "symbol:expression_parser:evaluate_expression": {
+          "x": 116.94333713540252,
+          "y": -298.61981992378463
+        },
+        "symbol:expression_parser:to_rpn": {
+          "x": 915.3181677683684,
+          "y": 459.3897490741293
+        },
+        "symbol:expression_parser:tokenize": {
+          "x": 401.204053159485,
+          "y": 253.92205221034777
+        },
+        "symbol:operations:CalculatorError": {
+          "x": 1020.9284186942392,
+          "y": -37.93801525166985
+        },
+        "symbol:operations:divide": {
+          "x": 117.35036001290732,
+          "y": -490.7380314859864
+        },
+        "symbol:operations:execute_function": {
+          "x": 116.5228790774946,
+          "y": -202.8543237367021
+        },
+        "symbol:operations:execute_operator": {
+          "x": 119.54015288087,
+          "y": -591.8562430481882
+        },
+        "symbol:operations:get_function_arity": {
+          "x": 114.95101438134716,
+          "y": -104.85816235967444
+        },
+        "symbol:operations:get_operator_associativity": {
+          "x": 113.83856075360384,
+          "y": -393.7361121745003
+        },
+        "symbol:operations:get_operator_precedence": {
+          "x": -23.77814385546762,
+          "y": 67.81023377694575
+        },
+        "symbol:operations:modulus": {
+          "x": -34.256871643239265,
+          "y": 194.8221586052449
+        },
+        "symbol:operations:square_root": {
+          "x": 144.7693348100549,
+          "y": 588.1763576875596
+        }
+      },
+      "reroutes": [],
+      "pinned_node_ids": [],
+      "groups": []
+    }
+  }
+}
